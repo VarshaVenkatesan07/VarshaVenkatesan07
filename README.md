@@ -1,19 +1,3 @@
-## Hi there 👋
-
-<!--
-**VarshaVenkatesan07/VarshaVenkatesan07** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
 <div align="center">
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:00D4FF,100:2ECC71&height=200&section=header&text=Varsha%20V&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Data%20Analyst%20%7C%20Data%20Science%20Enthusiast%20%7C%20Software%20Developer&descAlignY=55&descSize=18" width="100%"/>
@@ -26,8 +10,8 @@ Here are some ideas to get you started:
 <a href="https://www.linkedin.com/in/varsha-v-4564182b6/"><img src="https://img.shields.io/badge/LinkedIn-Connect-2ECC71?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 <a href="https://github.com/VarshaVenkatesan07"><img src="https://img.shields.io/badge/GitHub-Follow-00D4FF?style=for-the-badge&logo=github&logoColor=white"/></a>
 <a href="https://leetcode.com/u/Varsha_Venkatesan/"><img src="https://img.shields.io/badge/LeetCode-Solve-2ECC71?style=for-the-badge&logo=leetcode&logoColor=white"/></a>
-<a href="https://varsha-v-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-Visit-00D4FF?style=for-the-badge&logo=vercel&logoColor=white"/></a>
-<a href="https://varsha-v-portfolio.vercel.app/resume/Varsha_V_Resume.pdf"><img src="https://img.shields.io/badge/Resume-Download-2ECC71?style=for-the-badge&logo=readdotcv&logoColor=white"/></a>
+<a href="https://varsha-portfolio-bay.vercel.app" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Portfolio-Visit-00D4FF?style=for-the-badge&logo=vercel&logoColor=white"/></a>
+<a href="https://github.com/VarshaVenkatesan07/VarshaVenkatesan07/blob/main/VARSHA_V_Resume.pdf"><img src="https://img.shields.io/badge/Resume-Download-2ECC71?style=for-the-badge&logo=readdotcv&logoColor=white"/></a>
 
 📍 Salem, Tamil Nadu
 
@@ -36,7 +20,7 @@ Here are some ideas to get you started:
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=soft&color=0:00D4FF,100:2ECC71&height=4&section=header&animation=fadeIn" width="100%"/>
-  
+
 <div align="center">
 
 ### 📑 Table of Contents
@@ -301,7 +285,7 @@ Open To:
 <a href="mailto:varsha02v@gmail.com"><img src="https://img.shields.io/badge/Gmail-00D4FF?style=for-the-badge&logo=gmail&logoColor=white"/></a>
 <a href="https://www.linkedin.com/in/varsha-v-4564182b6/"><img src="https://img.shields.io/badge/LinkedIn-2ECC71?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
 <a href="https://github.com/VarshaVenkatesan07"><img src="https://img.shields.io/badge/GitHub-00D4FF?style=for-the-badge&logo=github&logoColor=white"/></a>
-<a href="https://varsha-v-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-2ECC71?style=for-the-badge&logo=vercel&logoColor=white"/></a>
+<a href="https://varsha-portfolio-bay.vercel.app" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/Portfolio-2ECC71?style=for-the-badge&logo=vercel&logoColor=white"/></a>
 
 </div>
 
