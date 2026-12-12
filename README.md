@@ -19,15 +19,7 @@
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:00D4FF,100:2ECC71&height=4&section=header&animation=fadeIn" width="100%"/>
 
-<div align="center">
-
-### 📑 Table of Contents
-
-[About](#about) • [Tech Stack](#tech-stack) • [Proficiency](#proficiency) • [Projects](#projects) • [Experience](#experience) • [Achievements](#achievements) • [Certifications](#certifications) • [Coding Profiles](#coding-profiles) • [GitHub Analytics](#github-analytics) • [Current Focus](#current-focus) • [Connect](#connect)
-
-</div>
 
 <img src="https://capsule-render.vercel.app/api?type=soft&color=0:00D4FF,100:2ECC71&height=4&section=header&animation=fadeIn" width="100%"/>
 
