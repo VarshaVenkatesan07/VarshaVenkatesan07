@@ -80,22 +80,7 @@ Aspiring Data Analyst and Software Engineer passionate about using data and tech
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:00D4FF,100:2ECC71&height=4&section=header&animation=fadeIn" width="100%"/>
 
-<a id="proficiency"></a>
-## 🔷 Data Science & ML Proficiency
-
-<div align="center">
-
-| Domain | Proficiency | Details |
-|---|---|---|
-| Exploratory Data Analysis | 🔵 Proficient | Data cleaning, structuring & trend discovery |
-| Business Intelligence | 🔵 Proficient | Interactive Power BI dashboards with DAX |
-| Statistics | 🟢 Familiar | Google Advanced Data Analytics coursework |
-| Machine Learning Foundations | 🟡 Learning | Applied ML fundamentals from coursework |
-| Computer Vision | 🟢 Applied | Real-time gesture recognition (OpenCV, MediaPipe) |
-
-</div>
 
 <img src="https://capsule-render.vercel.app/api?type=soft&color=0:00D4FF,100:2ECC71&height=4&section=header&animation=fadeIn" width="100%"/>
 
@@ -159,54 +144,16 @@ Wearable safety device detecting early blood blockage, monitoring temperature an
 
 <img src="https://capsule-render.vercel.app/api?type=soft&color=0:00D4FF,100:2ECC71&height=4&section=header&animation=fadeIn" width="100%"/>
 
-<a id="coding-profiles"></a>
-## 🔷 Coding Profiles
 
-<div align="center">
 
-<a href="https://leetcode.com/u/Varsha_Venkatesan/"><img src="https://img.shields.io/badge/LeetCode-Varsha__Venkatesan-00D4FF?style=for-the-badge&logo=leetcode&logoColor=white"/></a>
 
-</div>
 
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:00D4FF,100:2ECC71&height=4&section=header&animation=fadeIn" width="100%"/>
 
-<a id="github-analytics"></a>
-## 🔷 GitHub Analytics
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=VarshaVenkatesan07&custom_title=Varsha's%20Contribution%20Graph&bg_color=00D4FF,2ECC71&color=4169E1&line=4169E1&point=4169E1&area=true&area_color=4169E1&hide_border=true&hide_title=false" width="95%"/>
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:00D4FF,100:2ECC71&height=4&section=header&animation=fadeIn" width="100%"/>
 
-<a id="current-focus"></a>
-## 🔷 Current Focus
 
-```yaml
-Learning:
-  - Advanced SQL & query optimization
-  - Statistical foundations for analytics
-  - Applied machine learning fundamentals
-
-Building:
-  - Personal data analytics portfolio projects
-  - Power BI dashboards with real-world datasets
-
-Exploring:
-  - Business intelligence storytelling
-  - End-to-end data pipelines
-
-Open To:
-  - Data Analyst roles
-  - Data Science internships
-  - Software Development opportunities
-```
-
-<img src="https://capsule-render.vercel.app/api?type=soft&color=0:00D4FF,100:2ECC71&height=4&section=header&animation=fadeIn" width="100%"/>
-
-<a id="connect"></a>
 ## 🔷 Connect With Me
 
 <div align="center">
